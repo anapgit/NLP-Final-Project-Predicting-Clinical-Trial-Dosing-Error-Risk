@@ -62,9 +62,9 @@ Both text representations were evaluated using logistic regression with the same
 
 ## Repository Contents
 
-- **TF-IDF Notebook:** Implements TF-IDF feature extraction and logistic regression.
-- **MiniLM Notebook (Without Chunking):** Generates pretrained MiniLM embeddings using truncation for text exceeding the model's token limit.
-- **MiniLM Notebook (With Chunking):** Splits longer text inputs into chunks and combines their embeddings using a token-count-weighted average.
+- [TF-IDF Notebook](NLP_Project_TFIDF_code.ipynb): Implements TF-IDF feature extraction and logistic regression.
+- [MiniLM Notebook (Without Chunking)](NLP_Final_Project_MiniLM_code_Non_chunking.ipynb): Generates pretrained MiniLM embeddings using truncation for text exceeding the model's token limit.
+- [MiniLM Notebook (With Chunking)](NLP_Final_Project_MiniLM_code.ipynb): Preserves longer text inputs through chunking and token-count-weighted averaging.
 
 Both MiniLM notebooks contain the same code, including functions for encoding text with and without chunking. The only difference is which encoding function is called during feature extraction. Users can switch between the two approaches by commenting out one line and uncommenting the other. Separate notebooks are provided to preserve the experimental outputs for each approach.
 
